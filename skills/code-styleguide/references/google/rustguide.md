@@ -1,6 +1,6 @@
 # Rust Style Guide
 
-Source: <https://google.github.io/styleguide/rustguide.html> · google/styleguide@cceb297e9367 (2026-11-06) · CC-BY-3.0
+Source: <https://google.github.io/styleguide/rustguide.html> · google/styleguide@8d6165bd9ae4 (2026-12-03) · CC-BY-3.0
 
 ## Index
 
@@ -62,27 +62,27 @@ Source: <https://google.github.io/styleguide/rustguide.html> · google/styleguid
 - L814 When and how to write documentation
 - L876 Other Rust features
   - L878 Unsafe code
-  - L890 No unstable features
-  - L900 Getters and setters
-  - L948 Implement expected API sets together
-  - L952 Do not access items marked #[doc(hidden)] that you don't own
-  - L956 Use const functions responsibly
-  - L964 Avoid overloading for non-mathematical purposes
-  - L968 Apply #[non_exhaustive] to publicly-exposed enums
-  - L987 Apply #[non_exhaustive] to public structs with public fields
-  - L1005 #[must_use] on functions
-  - L1013 #[must_use] on types
-  - L1023 Do not run code before main()
-- L1027 Implementation concerns
-  - L1029 Don't overuse type inference
-  - L1040 Prefer pattern matching over check-then-unwrap
-  - L1059 Prefer expect over unwrap
-  - L1063 Don't omit patterns on non_exhaustive enums when matching
-  - L1112 Use context strings to clarify assertions
-  - L1162 Don't use iterator combinator chains when direct iteration is clearer
-  - L1254 Don't call panic::catch_unwind
-  - L1266 Prefer format! / write! for concatenation and substitution
-- L1278 Use the right per-codebase test framework
+  - L891 No unstable features
+  - L901 Getters and setters
+  - L949 Implement expected API sets together
+  - L953 Do not access items marked #[doc(hidden)] that you don't own
+  - L957 Use const functions responsibly
+  - L965 Avoid overloading for non-mathematical purposes
+  - L969 Apply #[non_exhaustive] to publicly-exposed enums
+  - L988 Apply #[non_exhaustive] to public structs with public fields
+  - L1006 #[must_use] on functions
+  - L1014 #[must_use] on types
+  - L1024 Do not run code before main()
+- L1028 Implementation concerns
+  - L1030 Don't overuse type inference
+  - L1041 Prefer pattern matching over check-then-unwrap
+  - L1060 Prefer expect over unwrap
+  - L1064 Don't omit patterns on non_exhaustive enums when matching
+  - L1113 Use context strings to clarify assertions
+  - L1163 Don't use iterator combinator chains when direct iteration is clearer
+  - L1255 Don't call panic::catch_unwind
+  - L1263 Prefer format! / write! for concatenation and substitution
+- L1275 Use the right per-codebase test framework
 
 ---
 
@@ -882,7 +882,8 @@ Don't write unsafe code unless there is no way to implement the same functionali
 If you do have to write unsafe code:
 
 - Encapsulate unsafe code in a safe abstraction and isolate it from business logic as much as possible. Ideally, unsafe code should be in a separate crate with few dependencies beyond the standard library.
-- Add a safety comment starting with `SAFETY:` that explains why the code is correct.
+- Write a `# Safety` doc-comment on unsafe abstractions explaining how to soundly use those abstractions.
+- Add a safety comment above `unsafe` blocks and impls starting with `SAFETY:` that explains why the code is correct.
 - Add a technical justification for unsafe code. Depending on context, this can be a justification for an individual unsafe block or a more general justification that covers an entire file or build target. The justification should answer these questions:
   - Why is this code not written in an equivalent safe way?
   - If the reason is performance, are there benchmarks?
@@ -1254,10 +1255,6 @@ for v in values {
 ### Don't call `panic::catch_unwind`
 
 Use of `panic::catch_unwind` is prohibited in first-party Rust code.
-
-Exceptions:
-
-- It is acceptable as a defense in depth mechanism as long as it is never _relied_ upon for any properties. A codebase that is already attempting to avoid panics may choose to wrap critical entry points with a `catch_unwind` recovery mechanism just in case a panic slips through. Code authors must convince the reviewer that the codebase is doing most of what it can to avoid panics. This exception only applies to code that has the possibility of being run with `panic=unwind` (so this does not apply to <span class=chrome>Chrome</span>, <span class=android>Android</span>, <span class=fuchsia>Fuchsia</span>).
 
 Rationale
 

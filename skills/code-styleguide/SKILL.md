@@ -3,7 +3,7 @@ name: "code-styleguide"
 description: "Google, Angular, and Android Kotlin style guides synced from upstream, covering Common Lisp, C++, C#, Go, Haskell, HTML/CSS, JavaScript, Java, JSON, Markdown, Objective-C, Python, R, Rust, Shell, TypeScript, Verilog, Vim script, XML Document Format, Angular, Kotlin. Use when writing, reviewing, refactoring, or formatting code that should follow one of these guides, or when the user asks about naming, formatting, comments, imports, or language-feature rules in these languages."
 license: "CC-BY-3.0, CC-BY-4.0, Apache-2.0"
 metadata:
-  updated: "2026-11-26"
+  updated: "2026-12-03"
   sources: "google/styleguide, angular/angular, developer.android.com"
   generator: "scripts/sync-code-styleguide.ts"
 ---
@@ -31,13 +31,13 @@ The project's own configuration, formatter, and surrounding code take precedence
 | Haskell | [Google's Haskell Style Guide](references/google/haskellguide.md) | 1-41 | 701 |
 | HTML/CSS | [Google HTML/CSS Style Guide](references/google/htmlcssguide.md) | 1-19 | 1015 |
 | JavaScript | [Google JavaScript Style Guide](references/google/jsguide.md) | 1-70 | 3118 |
-| Java | [Google Java Style Guide](references/google/javaguide.md) | 1-41 | 931 |
+| Java | [Google Java Style Guide](references/google/javaguide.md) | 1-41 | 933 |
 | JSON | [Google JSON Style Guide](references/google/jsoncguide.md) | 1-77 | 1310 |
 | Markdown | [Markdown style guide](references/google/docguide/style.md) | 1-40 | 784 |
 | Objective-C | [Google Objective-C Style Guide](references/google/objcguide.md) | 1-77 | 1737 |
-| Python | [Google Python Style Guide](references/google/pyguide.md) | 1-48 | 2459 |
+| Python | [Google Python Style Guide](references/google/pyguide.md) | 1-48 | 2471 |
 | R | [Google's R Style Guide](references/google/Rguide.md) | 1-17 | 110 |
-| Rust | [Rust Style Guide](references/google/rustguide.md) | 1-85 | 1284 |
+| Rust | [Rust Style Guide](references/google/rustguide.md) | 1-85 | 1281 |
 | Shell | [Shell Style Guide](references/google/shellguide.md) | 1-51 | 1074 |
 | TypeScript | [TS/JS Style Guide](references/google/tsguide.md) | 1-63 | 3538 |
 | Verilog | [Google Verilog Style Guide](references/google/verilogguide.md) | 1-126 | 4217 |

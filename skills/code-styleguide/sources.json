@@ -33,8 +33,8 @@
       "url": "https://google.github.io/styleguide/csharpguide.html",
       "repository": "google/styleguide",
       "path": "csharpguide.md",
-      "revision": "577f395ca4c30868313a6b234e582129d88d68f8",
-      "updated": "2026-10-23",
+      "revision": "8d6165bd9ae44050c99c5f093d51d8e4a29491a1",
+      "updated": "2026-12-03",
       "license": "CC-BY-3.0",
       "indexEnd": 37,
       "lines": 467
@@ -137,11 +137,11 @@
       "url": "https://google.github.io/styleguide/javaguide.html",
       "repository": "google/styleguide",
       "path": "javaguide.md",
-      "revision": "ab89e73079a79f97ea705f08af902a16d3063739",
-      "updated": "2026-11-04",
+      "revision": "8d6165bd9ae44050c99c5f093d51d8e4a29491a1",
+      "updated": "2026-12-03",
       "license": "CC-BY-3.0",
       "indexEnd": 41,
-      "lines": 931
+      "lines": 933
     },
     {
       "file": "references/google/jsoncguide.md",
@@ -189,11 +189,11 @@
       "url": "https://google.github.io/styleguide/pyguide.html",
       "repository": "google/styleguide",
       "path": "pyguide.md",
-      "revision": "6288a45d3fdce24235c57e6edbe3b22bc2e68d70",
-      "updated": "2026-11-12",
+      "revision": "1235895ea03eaad0e60981cb6bf2e5cdfd51520e",
+      "updated": "2026-12-03",
       "license": "CC-BY-3.0",
       "indexEnd": 48,
-      "lines": 2459
+      "lines": 2471
     },
     {
       "file": "references/google/Rguide.md",
@@ -215,11 +215,11 @@
       "url": "https://google.github.io/styleguide/rustguide.html",
       "repository": "google/styleguide",
       "path": "rustguide.md",
-      "revision": "cceb297e93677c31053e5e75de6b701a9204fc03",
-      "updated": "2026-11-06",
+      "revision": "8d6165bd9ae44050c99c5f093d51d8e4a29491a1",
+      "updated": "2026-12-03",
       "license": "CC-BY-3.0",
       "indexEnd": 85,
-      "lines": 1284
+      "lines": 1281
     },
     {
       "file": "references/google/shellguide.md",
