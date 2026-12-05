@@ -3,7 +3,7 @@ name: "code-styleguide"
 description: "Google, Angular, and Android Kotlin style guides synced from upstream, covering Common Lisp, C++, C#, Go, Haskell, HTML/CSS, JavaScript, Java, JSON, Markdown, Objective-C, Python, R, Rust, Shell, TypeScript, Verilog, Vim script, XML Document Format, Angular, Kotlin. Use when writing, reviewing, refactoring, or formatting code that should follow one of these guides, or when the user asks about naming, formatting, comments, imports, or language-feature rules in these languages."
 license: "CC-BY-3.0, CC-BY-4.0, Apache-2.0"
 metadata:
-  updated: "2026-12-03"
+  updated: "2026-12-05"
   sources: "google/styleguide, angular/angular, developer.android.com"
   generator: "scripts/sync-code-styleguide.ts"
 ---
@@ -39,7 +39,7 @@ The project's own configuration, formatter, and surrounding code take precedence
 | R | [Google's R Style Guide](references/google/Rguide.md) | 1-17 | 110 |
 | Rust | [Rust Style Guide](references/google/rustguide.md) | 1-85 | 1281 |
 | Shell | [Shell Style Guide](references/google/shellguide.md) | 1-51 | 1074 |
-| TypeScript | [TS/JS Style Guide](references/google/tsguide.md) | 1-63 | 3538 |
+| TypeScript | [TS/JS Style Guide](references/google/tsguide.md) | 1-63 | 3579 |
 | Verilog | [Google Verilog Style Guide](references/google/verilogguide.md) | 1-126 | 4217 |
 | Vim script | [Google Vimscript Style Guide](references/google/vimscriptguide.md) | 1-29 | 273 |
 | XML Document Format | [Google XML Document Format Style Guide](references/google/xmlguide.md) | 1-23 | 233 |
