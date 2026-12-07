@@ -72,11 +72,11 @@
       "url": "https://google.github.io/styleguide/go/decisions.html",
       "repository": "google/styleguide",
       "path": "go/decisions.md",
-      "revision": "4e404ae582e2c61ab88d5ae137afe96c4835ad38",
-      "updated": "2026-11-06",
+      "revision": "7019387885485a3927dfffd16fc0298c1a18a257",
+      "updated": "2026-12-07",
       "license": "CC-BY-3.0",
       "indexEnd": 77,
-      "lines": 2619
+      "lines": 2702
     },
     {
       "file": "references/google/go/guide.md",
