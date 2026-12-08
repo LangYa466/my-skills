@@ -1,6 +1,6 @@
 # TS/JS Style Guide
 
-Source: <https://google.github.io/styleguide/tsguide.html> · google/styleguide@d565ff3b40f1 (2026-12-05) · CC-BY-3.0
+Source: <https://google.github.io/styleguide/tsguide.html> · google/styleguide@fdbfa1336302 (2026-12-07) · CC-BY-3.0
 
 ## Index
 
@@ -222,17 +222,17 @@ Prefer namespace imports when using many different symbols from large APIs. A na
 
 ```ts bad
 // Bad: overlong import statement of needlessly namespaced names.
-import {Item as TableviewItem, Header as TableviewHeader, Row as TableviewRow,
-  Model as TableviewModel, Renderer as TableviewRenderer} from './tableview';
+import {Item as TableViewItem, Header as TableViewHeader, Row as TableViewRow,
+  Model as TableViewModel, Renderer as TableViewRenderer} from './table_view';
 
-let item: TableviewItem|undefined;
+let item: TableViewItem|undefined;
 ```
 
 ```ts good
 // Better: use the module for namespacing.
-import * as tableview from './tableview';
+import * as tableView from './table_view';
 
-let item: tableview.Item|undefined;
+let item: tableView.Item|undefined;
 ```
 
 ```ts bad
