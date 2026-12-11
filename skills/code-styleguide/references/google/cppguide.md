@@ -1,6 +1,6 @@
 # Google C++ Style Guide
 
-Source: <https://google.github.io/styleguide/cppguide.html> · google/styleguide@72372684427a (2026-11-09) · CC-BY-3.0
+Source: <https://google.github.io/styleguide/cppguide.html> · google/styleguide@cf558c8c6f12 (2026-12-10) · CC-BY-3.0
 
 ## Index
 
@@ -95,28 +95,28 @@ Source: <https://google.github.io/styleguide/cppguide.html> · google/styleguide
   - L2878 Punctuation, Spelling, and Grammar
   - L2886 TODO Comments
 - L2901 Formatting
-  - L2907 Line Length
-  - L2939 Non-ASCII Characters
-  - L2951 Spaces vs. Tabs
-  - L2957 Function Declarations and Definitions
-  - L3047 Lambda Expressions
-  - L3069 Floating-point Literals
-  - L3087 Function Calls
-  - L3145 Braced Initializer List Format
-  - L3179 Looping and Branching Statements
-  - L3309 Pointer and Reference Expressions and Types
-  - L3352 Boolean Expressions
-  - L3368 Return Values
-  - L3386 Variable and Array Initialization
-  - L3413 Preprocessor Directives
-  - L3442 Class Format
-  - L3480 Constructor Initializer Lists
-  - L3513 Namespace Formatting
-  - L3542 Horizontal Whitespace
-  - L3632 Vertical Whitespace
-- L3638 Exceptions to the Rules
-  - L3642 Existing Non-conformant Code
-  - L3648 Windows Code
+  - L2909 Line Length
+  - L2943 Non-ASCII Characters
+  - L2955 Spaces vs. Tabs
+  - L2961 Function Declarations and Definitions
+  - L3051 Lambda Expressions
+  - L3073 Floating-point Literals
+  - L3091 Function Calls
+  - L3149 Braced Initializer List Format
+  - L3183 Looping and Branching Statements
+  - L3313 Pointer and Reference Expressions and Types
+  - L3356 Boolean Expressions
+  - L3372 Return Values
+  - L3390 Variable and Array Initialization
+  - L3417 Preprocessor Directives
+  - L3446 Class Format
+  - L3484 Constructor Initializer Lists
+  - L3517 Namespace Formatting
+  - L3546 Horizontal Whitespace
+  - L3636 Vertical Whitespace
+- L3642 Exceptions to the Rules
+  - L3646 Existing Non-conformant Code
+  - L3652 Windows Code
 
 ---
 
@@ -2902,6 +2902,8 @@ If your `TODO` is of the form "At a future date do something" make sure that you
 
 Coding style and formatting are pretty arbitrary, but a project is much easier to follow if everyone uses the same style. Individuals may not agree with every aspect of the formatting rules, and some of the rules may take some getting used to, but it is important that all project contributors follow the style rules so that they can all read and understand everyone's code easily.
 
+Formatting produced by `clang-format` using Google style is acceptable even where it deviates slightly from these rules.
+
 To help you format code correctly, we've created a [settings file for emacs](https://raw.githubusercontent.com/google/styleguide/gh-pages/google-c-style.el).
 
 ### Line Length
@@ -2935,6 +2937,8 @@ A line may exceed 80 characters if it is
 - a [header guard.](#The__define_Guard)
 
 - a using-declaration.
+
+- formatted that way by `clang-format` using Google style.
 
 ### Non-ASCII Characters
 

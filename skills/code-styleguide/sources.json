@@ -20,11 +20,11 @@
       "url": "https://google.github.io/styleguide/cppguide.html",
       "repository": "google/styleguide",
       "path": "cppguide.md",
-      "revision": "72372684427af9861212ee7f1cdbb48b6f497857",
-      "updated": "2026-11-09",
+      "revision": "cf558c8c6f1234a8289d84a361c70c4d6b46dfd9",
+      "updated": "2026-12-10",
       "license": "CC-BY-3.0",
       "indexEnd": 119,
-      "lines": 3665
+      "lines": 3669
     },
     {
       "file": "references/google/csharpguide.md",
