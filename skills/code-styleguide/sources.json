@@ -215,11 +215,11 @@
       "url": "https://google.github.io/styleguide/rustguide.html",
       "repository": "google/styleguide",
       "path": "rustguide.md",
-      "revision": "8d6165bd9ae44050c99c5f093d51d8e4a29491a1",
-      "updated": "2026-12-03",
+      "revision": "6bd108a865999fd4b3233d4b2879e4832cac0ee9",
+      "updated": "2026-12-11",
       "license": "CC-BY-3.0",
       "indexEnd": 85,
-      "lines": 1281
+      "lines": 1283
     },
     {
       "file": "references/google/shellguide.md",

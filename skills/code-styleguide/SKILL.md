@@ -3,7 +3,7 @@ name: "code-styleguide"
 description: "Google, Angular, and Android Kotlin style guides synced from upstream, covering Common Lisp, C++, C#, Go, Haskell, HTML/CSS, JavaScript, Java, JSON, Markdown, Objective-C, Python, R, Rust, Shell, TypeScript, Verilog, Vim script, XML Document Format, Angular, Kotlin. Use when writing, reviewing, refactoring, or formatting code that should follow one of these guides, or when the user asks about naming, formatting, comments, imports, or language-feature rules in these languages."
 license: "CC-BY-3.0, CC-BY-4.0, Apache-2.0"
 metadata:
-  updated: "2026-12-10"
+  updated: "2026-12-11"
   sources: "google/styleguide, angular/angular, developer.android.com"
   generator: "scripts/sync-code-styleguide.ts"
 ---
@@ -37,7 +37,7 @@ The project's own configuration, formatter, and surrounding code take precedence
 | Objective-C | [Google Objective-C Style Guide](references/google/objcguide.md) | 1-77 | 1737 |
 | Python | [Google Python Style Guide](references/google/pyguide.md) | 1-48 | 2471 |
 | R | [Google's R Style Guide](references/google/Rguide.md) | 1-17 | 110 |
-| Rust | [Rust Style Guide](references/google/rustguide.md) | 1-85 | 1281 |
+| Rust | [Rust Style Guide](references/google/rustguide.md) | 1-85 | 1283 |
 | Shell | [Shell Style Guide](references/google/shellguide.md) | 1-51 | 1074 |
 | TypeScript | [TS/JS Style Guide](references/google/tsguide.md) | 1-63 | 3579 |
 | Verilog | [Google Verilog Style Guide](references/google/verilogguide.md) | 1-126 | 4217 |

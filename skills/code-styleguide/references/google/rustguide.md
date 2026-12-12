@@ -1,6 +1,6 @@
 # Rust Style Guide
 
-Source: <https://google.github.io/styleguide/rustguide.html> · google/styleguide@8d6165bd9ae4 (2026-12-03) · CC-BY-3.0
+Source: <https://google.github.io/styleguide/rustguide.html> · google/styleguide@6bd108a86599 (2026-12-11) · CC-BY-3.0
 
 ## Index
 
@@ -60,29 +60,29 @@ Source: <https://google.github.io/styleguide/rustguide.html> · google/styleguid
   - L795 Naming initialization functions
   - L803 Avoid abbreviations
 - L814 When and how to write documentation
-- L876 Other Rust features
-  - L878 Unsafe code
-  - L891 No unstable features
-  - L901 Getters and setters
-  - L949 Implement expected API sets together
-  - L953 Do not access items marked #[doc(hidden)] that you don't own
-  - L957 Use const functions responsibly
-  - L965 Avoid overloading for non-mathematical purposes
-  - L969 Apply #[non_exhaustive] to publicly-exposed enums
-  - L988 Apply #[non_exhaustive] to public structs with public fields
-  - L1006 #[must_use] on functions
-  - L1014 #[must_use] on types
-  - L1024 Do not run code before main()
-- L1028 Implementation concerns
-  - L1030 Don't overuse type inference
-  - L1041 Prefer pattern matching over check-then-unwrap
-  - L1060 Prefer expect over unwrap
-  - L1064 Don't omit patterns on non_exhaustive enums when matching
-  - L1113 Use context strings to clarify assertions
-  - L1163 Don't use iterator combinator chains when direct iteration is clearer
-  - L1255 Don't call panic::catch_unwind
-  - L1263 Prefer format! / write! for concatenation and substitution
-- L1275 Use the right per-codebase test framework
+- L878 Other Rust features
+  - L880 Unsafe code
+  - L893 No unstable features
+  - L903 Getters and setters
+  - L951 Implement expected API sets together
+  - L955 Do not access items marked #[doc(hidden)] that you don't own
+  - L959 Use const functions responsibly
+  - L967 Avoid overloading for non-mathematical purposes
+  - L971 Apply #[non_exhaustive] to publicly-exposed enums
+  - L990 Apply #[non_exhaustive] to public structs with public fields
+  - L1008 #[must_use] on functions
+  - L1016 #[must_use] on types
+  - L1026 Do not run code before main()
+- L1030 Implementation concerns
+  - L1032 Don't overuse type inference
+  - L1043 Prefer pattern matching over check-then-unwrap
+  - L1062 Prefer expect over unwrap
+  - L1066 Don't omit patterns on non_exhaustive enums when matching
+  - L1115 Use context strings to clarify assertions
+  - L1165 Don't use iterator combinator chains when direct iteration is clearer
+  - L1257 Don't call panic::catch_unwind
+  - L1265 Prefer format! / write! for concatenation and substitution
+- L1277 Use the right per-codebase test framework
 
 ---
 
@@ -822,6 +822,8 @@ Best practices for documentation comments:
 - Always document panic cases for functions which may panic due to malformed input.
 
 - Clearly document invariants for unsafe functions and traits.
+
+- Lifetime parameters normally need no documentation: [descriptive names](#lifetimes) and the signature are enough, and restating the signature in prose is noise. Document them only when the lifetimes encode a contract that the signature alone does not explain, for example what the separate `'scope` and `'env` lifetimes of [`std::thread::scope`](https://doc.rust-lang.org/std/thread/fn.scope.html#lifetimes) each stand for. In that rare case, explain it under a `# Lifetimes` heading.
 
 - Use capitalization and punctuation.
 
