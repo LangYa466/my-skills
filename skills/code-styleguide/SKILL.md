@@ -3,7 +3,7 @@ name: "code-styleguide"
 description: "Consult Google, Angular or Android Kotlin style guides for a specific convention, style review or formatting question. Covers C++, C#, Go, Java, Kotlin, JS/TS, Python, Rust, Shell, HTML/CSS, Markdown and other indexed languages."
 license: "CC-BY-3.0, CC-BY-4.0, Apache-2.0"
 metadata:
-  updated: "2026-12-14"
+  updated: "2026-12-15"
   sources: "google/styleguide, angular/angular, developer.android.com"
   generator: "scripts/sync-code-styleguide.ts"
 ---
@@ -24,7 +24,7 @@ Don't reformat unrelated code or report a guide preference as a correctness bug.
 | Topic | Reference | Index | Lines |
 | --- | --- | --- | --- |
 | Common Lisp | [Google Common Lisp Style Guide](references/google/lispguide.md) | 1-55 | 1161 |
-| C++ | [Google C++ Style Guide](references/google/cppguide.md) | 1-119 | 3669 |
+| C++ | [Google C++ Style Guide](references/google/cppguide.md) | 1-120 | 3734 |
 | C# | [C# at Google Style Guide](references/google/csharpguide.md) | 1-37 | 467 |
 | Go | [Go Style](references/google/go/index.md) | 1-10 | 120 |
 | Go | [Go Style Best Practices](references/google/go/best-practices.md) | 1-61 | 2862 |

@@ -1,6 +1,6 @@
 # Google Objective-C Style Guide
 
-Source: <https://google.github.io/styleguide/objcguide.html> · google/styleguide@110139e6e9b1 (2026-11-11) · CC-BY-3.0
+Source: <https://google.github.io/styleguide/objcguide.html> · google/styleguide@9a3286a5333c (2026-12-15) · CC-BY-3.0
 
 ## Index
 
@@ -133,7 +133,7 @@ Here is an example header file, demonstrating the correct commenting and spacing
  * Convenience creation method.
  * See -initWithBar: for details about @c bar.
  *
- * @param bar The string for fooing.
+ * @param bar The Bar instance for fooing.
  * @return An instance of Foo.
  */
 + (instancetype)fooWithBar:(Bar *)bar;
@@ -141,7 +141,7 @@ Here is an example header file, demonstrating the correct commenting and spacing
 /**
  * Initializes and returns a Foo object using the provided Bar instance.
  *
- * @param bar A string that represents a thing that does a thing.
+ * @param bar A Bar instance that represents a thing that does a thing.
  */
 - (instancetype)initWithBar:(Bar *)bar NS_DESIGNATED_INITIALIZER;
 

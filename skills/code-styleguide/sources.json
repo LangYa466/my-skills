@@ -20,11 +20,11 @@
       "url": "https://google.github.io/styleguide/cppguide.html",
       "repository": "google/styleguide",
       "path": "cppguide.md",
-      "revision": "cf558c8c6f1234a8289d84a361c70c4d6b46dfd9",
-      "updated": "2026-12-10",
+      "revision": "eba064479e0ad1970746251e118d10f4dbf16895",
+      "updated": "2026-12-15",
       "license": "CC-BY-3.0",
-      "indexEnd": 119,
-      "lines": 3669
+      "indexEnd": 120,
+      "lines": 3734
     },
     {
       "file": "references/google/csharpguide.md",
@@ -176,8 +176,8 @@
       "url": "https://google.github.io/styleguide/objcguide.html",
       "repository": "google/styleguide",
       "path": "objcguide.md",
-      "revision": "110139e6e9b1d1d6803fc0b2dbca1d2be979a024",
-      "updated": "2026-11-11",
+      "revision": "9a3286a5333c7d3b215e02f56e83ba7b977a5e0c",
+      "updated": "2026-12-15",
       "license": "CC-BY-3.0",
       "indexEnd": 77,
       "lines": 1737
