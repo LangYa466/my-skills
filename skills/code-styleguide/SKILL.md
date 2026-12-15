@@ -1,6 +1,6 @@
 ---
 name: "code-styleguide"
-description: "Google, Angular, and Android Kotlin style guides synced from upstream, covering Common Lisp, C++, C#, Go, Haskell, HTML/CSS, JavaScript, Java, JSON, Markdown, Objective-C, Python, R, Rust, Shell, TypeScript, Verilog, Vim script, XML Document Format, Angular, Kotlin. Use when writing, reviewing, refactoring, or formatting code that should follow one of these guides, or when the user asks about naming, formatting, comments, imports, or language-feature rules in these languages."
+description: "Consult Google, Angular or Android Kotlin style guides for a specific convention, style review or formatting question. Covers C++, C#, Go, Java, Kotlin, JS/TS, Python, Rust, Shell, HTML/CSS, Markdown and other indexed languages."
 license: "CC-BY-3.0, CC-BY-4.0, Apache-2.0"
 metadata:
   updated: "2026-12-14"
@@ -10,14 +10,16 @@ metadata:
 
 # Code style guides
 
-Each reference is one upstream guide converted to Markdown. Load only what the task needs:
+Use the project's own rules, formatter and surrounding code first. Consult a
+reference when the user requests it or the project leaves a style question open.
+Don't reformat unrelated code or report a guide preference as a correctness bug.
 
-1. Pick the reference for the language or framework below.
-2. Read its index (the line range in the Index column). Each entry gives the line where a section starts.
-3. Read only the sections you need, starting at those lines.
-
-Code fences tagged `good` show recommended code; fences tagged `bad` show code to avoid.
-The project's own configuration, formatter, and surrounding code take precedence over these guides.
+1. Choose the language or framework below. For Go, start with the index if the
+   relevant guide is unclear.
+2. Read the listed index range, then only the section that settles the question.
+   Fences marked `good` recommend a pattern; `bad` illustrates what to avoid.
+3. When explaining a rule, identify the guide and section. Distinguish a documented
+   requirement from a recommendation or an inference.
 
 | Topic | Reference | Index | Lines |
 | --- | --- | --- | --- |

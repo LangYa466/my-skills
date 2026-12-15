@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | `ai-coauthor-trailer` | skill | [`skills/ai-coauthor-trailer/`](skills/ai-coauthor-trailer/SKILL.md) | AI commit 的 `Co-Authored-By` 该用哪个 email：只有能在 GitHub 关联到厂商账号的模型才加，附查证脚本 `scripts/resolve-email.sh` |
 | `code-styleguide` | skill | [`skills/code-styleguide/`](skills/code-styleguide/SKILL.md) | 代码风格规则：Google、Angular、Android Kotlin 官方 style guide 转成 Markdown，写 / review / 格式化代码时按语言加载 |
-| `i-have-adhd` | rule（`alwaysApply`） | [`rules/i-have-adhd.md`](rules/i-have-adhd.md) | 回复格式规则：先给下一步动作、步骤编号、每轮重述进度、压掉跑题内容、具体时间估计 |
+| `i-have-adhd` | rule（`alwaysApply`） | [`rules/i-have-adhd.md`](rules/i-have-adhd.md) | 本地调整的回复偏好：答案优先、操作分步、只报告重要进度、保留指定输出格式 |
 | `jimmer-java` | skill | [`skills/jimmer-java/`](skills/jimmer-java/SKILL.md) | Jimmer ORM（Java API）：`JSqlClient`、实体映射、DTO 语言、save command、查询 DSL、Spring Boot。镜像自 [jimmer-skills](https://github.com/LangYa466/jimmer-skills) |
 | `jimmer-kotlin` | skill | [`skills/jimmer-kotlin/`](skills/jimmer-kotlin/SKILL.md) | Jimmer ORM（Kotlin API）：`KSqlClient`、KSP、`fetchBy { }`、扩展属性 DSL。镜像自 [jimmer-skills](https://github.com/LangYa466/jimmer-skills) |
 | `original-ui-craft` | skill | [`skills/original-ui-craft/`](skills/original-ui-craft/SKILL.md) | 原创 UI/UX 艺术指导与前端工艺：从对象本质推导布局、材质与交互，避开 AI 模板惯性。自制（Gemini 4 Neon xhigh 协作） |
@@ -48,7 +48,7 @@ Install skills from https://github.com/LangYa466/my-skills for me.
 | 脚本 | 上游 | 产出 |
 | --- | --- | --- |
 | [`scripts/sync-code-styleguide.ts`](scripts/sync-code-styleguide.ts) | `sources.json` 列出的每份 guide | `references/*.md`（含行号索引）、`sources.json` 的 revision、`SKILL.md` 表格 |
-| [`scripts/sync-i-have-adhd.ts`](scripts/sync-i-have-adhd.ts) | `ayghri/i-have-adhd` 的 `skills/i-have-adhd/SKILL.md` | `rules/i-have-adhd.md` 正文（保留本地 frontmatter）、`rules/i-have-adhd.LICENSE` |
+| [`scripts/sync-i-have-adhd.ts`](scripts/sync-i-have-adhd.ts) | `ayghri/i-have-adhd` 的 `skills/i-have-adhd/SKILL.md` | 更新 `upstream/i-have-adhd.md` 供比对，以及 `rules/i-have-adhd.LICENSE`；需要的改动手动移植到 `rules/i-have-adhd.md` |
 | [`scripts/sync-jimmer-skills.ts`](scripts/sync-jimmer-skills.ts) | `LangYa466/jimmer-skills` 的 `skills/jimmer-{java,kotlin}/` | 整个目录覆盖（上游删掉的文件也会删） |
 
 本地手动同步：

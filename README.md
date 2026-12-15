@@ -10,7 +10,7 @@ Personal skills and rules for AI coding agents (omp / Claude Code).
 | --- | --- | --- | --- |
 | `ai-coauthor-trailer` | skill | [`skills/ai-coauthor-trailer/`](skills/ai-coauthor-trailer/SKILL.md) | Which email to put in an AI commit's `Co-Authored-By`: only models whose email links to a vendor-owned GitHub account; ships `scripts/resolve-email.sh` to verify |
 | `code-styleguide` | skill | [`skills/code-styleguide/`](skills/code-styleguide/SKILL.md) | Google, Angular, and Android Kotlin style guides as Markdown, loaded per language when writing, reviewing, or formatting code |
-| `i-have-adhd` | rule (`alwaysApply`) | [`rules/i-have-adhd.md`](rules/i-have-adhd.md) | Reply shape: next action first, numbered steps, restated progress, no tangents, concrete time estimates |
+| `i-have-adhd` | rule (`alwaysApply`) | [`rules/i-have-adhd.md`](rules/i-have-adhd.md) | Locally adapted reply defaults: answer first, numbered actions, meaningful updates, exact output formats |
 | `jimmer-java` | skill | [`skills/jimmer-java/`](skills/jimmer-java/SKILL.md) | Jimmer ORM (Java API): `JSqlClient`, entity mapping, DTO language, save commands, query DSL, Spring Boot. Mirrored from [jimmer-skills](https://github.com/LangYa466/jimmer-skills) |
 | `jimmer-kotlin` | skill | [`skills/jimmer-kotlin/`](skills/jimmer-kotlin/SKILL.md) | Jimmer ORM (Kotlin API): `KSqlClient`, KSP, `fetchBy { }`, extension-property DSL. Mirrored from [jimmer-skills](https://github.com/LangYa466/jimmer-skills) |
 | `original-ui-craft` | skill | [`skills/original-ui-craft/`](skills/original-ui-craft/SKILL.md) | Original UI/UX art direction and front-end craft: derive layout, material, and interaction from the subject instead of AI templates. Self-made (with Gemini 4 Neon xhigh) |
@@ -48,7 +48,7 @@ Install skills from https://github.com/LangYa466/my-skills for me.
 | Script | Upstream | Output |
 | --- | --- | --- |
 | [`scripts/sync-code-styleguide.ts`](scripts/sync-code-styleguide.ts) | Each guide listed in `sources.json` | `references/*.md` (with line-number index), `sources.json` revisions, the `SKILL.md` table |
-| [`scripts/sync-i-have-adhd.ts`](scripts/sync-i-have-adhd.ts) | `skills/i-have-adhd/SKILL.md` in `ayghri/i-have-adhd` | Body of `rules/i-have-adhd.md` (local frontmatter kept), `rules/i-have-adhd.LICENSE` |
+| [`scripts/sync-i-have-adhd.ts`](scripts/sync-i-have-adhd.ts) | `skills/i-have-adhd/SKILL.md` in `ayghri/i-have-adhd` | Review copy in `upstream/i-have-adhd.md` and license in `rules/i-have-adhd.LICENSE`. Port changes to `rules/i-have-adhd.md` manually. |
 | [`scripts/sync-jimmer-skills.ts`](scripts/sync-jimmer-skills.ts) | `skills/jimmer-{java,kotlin}/` in `LangYa466/jimmer-skills` | Whole directories replaced (files deleted upstream are deleted here) |
 
 Manual sync:

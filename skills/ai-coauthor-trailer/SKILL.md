@@ -1,23 +1,26 @@
 ---
 name: ai-coauthor-trailer
-description: "Pick the `Co-Authored-By:` trailer for an AI model so GitHub links it to a real account, or omit it when no such account exists. Covers Claude, GPT/Codex, Gemini, Grok, Qwen, Mistral, DeepSeek, Kimi, GLM, MiniMax, Llama, and agent products (Copilot, Cursor, Amp, Devin, Jules). Use when writing a commit or PR with AI attribution, or when checking whether a vendor has a linkable GitHub identity."
+description: "Choose or verify a GitHub Co-Authored-By trailer for AI-assisted commits and PRs. Distinguish runtime models from routers and agent products; omit unverified identities."
 metadata:
   verified: "2026-11-27"
 ---
 
 # AI co-author trailers
 
-GitHub shows a co-author avatar only when the trailer email is a **verified email of a User or Bot account**. Organization accounts cannot author commits, so `<id>+<org>@users.noreply.github.com` never links, and neither does an invented vendor address such as `noreply@deepseek.com`.
+For model attribution, use the model that produced the work. The project being
+edited, requested migration target and router are not evidence of that identity.
 
-Rule: add the trailer only if the model's vendor owns a linkable account below. Otherwise omit it.
+1. Read the runtime model ID. Keep the model family, version and variant; drop
+   the provider prefix. If the runtime identity is unknown, omit the trailer.
+2. Match the model to a verified vendor **User or Bot** below. Organizations,
+   lookalike accounts and guessed addresses don't qualify. No match → omit.
+3. Place the trailer after a blank line at the end of the message. For example,
+   **only** for runtime `codex/gpt-6.3-astra`:
 
-```text
-Co-Authored-By: <Model Name> <email from the table>
-```
+   `Co-Authored-By: GPT-6.3 Astra <noreply@openai.com>`
 
-- `<Model Name>`: the model actually running, from the runtime context (`Model: <provider>/<model-id>`), e.g. `DeepSeek V4.1 Flash`, `Claude Opus 5.5`. Never copy a name from an example.
-- Choose the row by the **model name**, not the routing provider (`moff`, `ds`, `official`, `sub2api`, `skiapi`, `openrouter` are routers).
-- Model unknown → omit.
+Use a product identity only for explicit product attribution, never as a fallback
+for an unknown model. Re-check a row only when requested or when evidence conflicts.
 
 ## Models with a linkable account
 
@@ -42,8 +45,6 @@ Co-Authored-By: <Model Name> <email from the table>
 | `hunyuan` / `seed`/`doubao` / `step` / `mimo` / `longcat` / `ling` / `ernie` / `granite` / `command` | `Tencent-Hunyuan` / `ByteDance-Seed` / `stepfun-ai` / `XiaomiMiMo` / `meituan-longcat` / `inclusionAI` / `PaddlePaddle` / `ibm-granite` / `cohere-ai` | — |
 
 Same-name personal accounts are squatters, not vendors: `github.com/Anthropic` (Marcel J Bennett), `kimi`, `grok`, `glm`, `qwen`. `gemini` and `deepseek` are unrelated organizations.
-
-DeepSeek decision (2026-11-27): a self-owned machine account (GitHub allows one free machine account per person; `langya-deepseek` and `deepseek-coauthor` were unregistered) would give DeepSeek commits an avatar, but the owner chose to skip it for now. DeepSeek commits carry no trailer. Never register or invent such an account on the user's behalf.
 
 ## Agent products
 

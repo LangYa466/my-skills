@@ -29,7 +29,7 @@ jobs:
 
       - name: Commit changes
         run: |
-          git add -A skills rules
+          git add -A skills rules upstream
           if git diff --cached --quiet; then
             echo "Already up to date."
             exit 0
