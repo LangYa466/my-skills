@@ -3,7 +3,7 @@ name: "code-styleguide"
 description: "Consult Google, Angular or Android Kotlin style guides for a specific convention, style review or formatting question. Covers C++, C#, Go, Java, Kotlin, JS/TS, Python, Rust, Shell, HTML/CSS, Markdown and other indexed languages."
 license: "CC-BY-3.0, CC-BY-4.0, Apache-2.0"
 metadata:
-  updated: "2026-12-15"
+  updated: "2026-12-16"
   sources: "google/styleguide, angular/angular, developer.android.com"
   generator: "scripts/sync-code-styleguide.ts"
 ---

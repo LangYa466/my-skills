@@ -1,6 +1,6 @@
 # Google Objective-C Style Guide
 
-Source: <https://google.github.io/styleguide/objcguide.html> · google/styleguide@9a3286a5333c (2026-12-15) · CC-BY-3.0
+Source: <https://google.github.io/styleguide/objcguide.html> · google/styleguide@55537ce487ed (2026-12-16) · CC-BY-3.0
 
 ## Index
 
@@ -920,7 +920,7 @@ Since internal methods are not really private, it's easy to accidentally overrid
 
 C/C++ headers include other C/C++ headers using `#include`. Using `#import` on C/C++ headers prevents future inclusions using `#include` and could result in unintended compilation behavior.
 
-C/C++ headers should provide their own `#define` guard.
+C/C++ headers should provide their own `#define` [guard](https://google.github.io/styleguide/cppguide.html#The__define_Guard).
 
 ### Order of Includes
 
