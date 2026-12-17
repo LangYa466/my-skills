@@ -1,6 +1,6 @@
 # TS/JS Style Guide
 
-Source: <https://google.github.io/styleguide/tsguide.html> · google/styleguide@fdbfa1336302 (2026-12-07) · CC-BY-3.0
+Source: <https://google.github.io/styleguide/tsguide.html> · google/styleguide@c0dac57f2c52 (2026-12-17) · CC-BY-3.0
 
 ## Index
 
@@ -31,36 +31,36 @@ Source: <https://google.github.io/styleguide/tsguide.html> · google/styleguide@
   - L2495 Rules by identifier type
 - L2652 Type system
   - L2656 Type inference
-  - L2756 Undefined and null
-  - L2790 Use structural types
-  - L2883 Prefer interfaces over type literal aliases
-  - L2909 Array<T> Type
-  - L2947 Indexable types / index signatures ({[key: string]: T})
-  - L2972 Mapped and conditional types
-  - L3025 any Type
-  - L3104 {} Type
-  - L3135 Tuple types
-  - L3179 Wrapper types
-  - L3190 Return type only generics
-- L3196 Toolchain requirements
-  - L3202 TypeScript compiler
-  - L3225 Conformance
-- L3235 Comments and documentation
-  - L3273 JSDoc general form
-  - L3299 Markdown
-  - L3334 JSDoc tags
-  - L3357 Line wrapping
-  - L3378 Document all top-level exports of modules
-  - L3386 Class comments
-  - L3392 Method and function comments
-  - L3400 Parameter property comments
-  - L3433 JSDoc type annotations
-  - L3439 Make comments that actually add information
-  - L3483 Place documentation prior to decorators
-- L3511 Policies
-  - L3515 Consistency
-  - L3534 Deprecation
-  - L3540 Generated code: mostly exempt
+  - L2769 Undefined and null
+  - L2803 Use structural types
+  - L2896 Prefer interfaces over type literal aliases
+  - L2922 Array<T> Type
+  - L2960 Indexable types / index signatures ({[key: string]: T})
+  - L2985 Mapped and conditional types
+  - L3038 any Type
+  - L3117 {} Type
+  - L3148 Tuple types
+  - L3192 Wrapper types
+  - L3203 Return type only generics
+- L3209 Toolchain requirements
+  - L3215 TypeScript compiler
+  - L3238 Conformance
+- L3248 Comments and documentation
+  - L3286 JSDoc general form
+  - L3312 Markdown
+  - L3347 JSDoc tags
+  - L3370 Line wrapping
+  - L3391 Document all top-level exports of modules
+  - L3399 Class comments
+  - L3405 Method and function comments
+  - L3413 Parameter property comments
+  - L3446 JSDoc type annotations
+  - L3452 Make comments that actually add information
+  - L3496 Place documentation prior to decorators
+- L3524 Policies
+  - L3528 Consistency
+  - L3547 Deprecation
+  - L3553 Generated code: mostly exempt
 
 ---
 
@@ -2681,6 +2681,19 @@ const x: Set<string> = new Set<string>();
 ```ts good
 const x = new Set<string>();             // Preferred when local
 export const y: Set<string> = new Set(); // Annotation required for exports
+```
+
+Keep explicit right-hand generic type arguments when constructor or factory arguments prevent TypeScript from inferring the annotated type from context. TypeScript infers type arguments from call arguments before falling back to the declared type annotation. Passing `null`, `[]`, a narrower union member, or mixed-type entries can narrow an invariant generic type or break overload resolution.
+
+```ts good
+// Good: Explicit right-hand type arguments are required for compilation.
+export const selectedId: BehaviorSubject<string|null> =
+    new BehaviorSubject<string|null>(null);
+export const items: BehaviorSubject<Item[]> = new BehaviorSubject<Item[]>([]);
+export const labels: Map<KeyA|KeyB, string> = new Map<KeyA|KeyB, string>([
+  [KeyA.ONE, 'one'],
+  [KeyB.TWO, 'two'],
+]);
 ```
 
 For more complex expressions, type annotations can help with readability of the program:

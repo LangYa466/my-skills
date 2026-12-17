@@ -3,7 +3,7 @@ name: "code-styleguide"
 description: "Consult Google, Angular or Android Kotlin style guides for a specific convention, style review or formatting question. Covers C++, C#, Go, Java, Kotlin, JS/TS, Python, Rust, Shell, HTML/CSS, Markdown and other indexed languages."
 license: "CC-BY-3.0, CC-BY-4.0, Apache-2.0"
 metadata:
-  updated: "2026-12-16"
+  updated: "2026-12-17"
   sources: "google/styleguide, angular/angular, developer.android.com"
   generator: "scripts/sync-code-styleguide.ts"
 ---
@@ -41,7 +41,7 @@ Don't reformat unrelated code or report a guide preference as a correctness bug.
 | R | [Google's R Style Guide](references/google/Rguide.md) | 1-17 | 110 |
 | Rust | [Rust Style Guide](references/google/rustguide.md) | 1-85 | 1283 |
 | Shell | [Shell Style Guide](references/google/shellguide.md) | 1-51 | 1074 |
-| TypeScript | [TS/JS Style Guide](references/google/tsguide.md) | 1-63 | 3579 |
+| TypeScript | [TS/JS Style Guide](references/google/tsguide.md) | 1-63 | 3592 |
 | Verilog | [Google Verilog Style Guide](references/google/verilogguide.md) | 1-126 | 4217 |
 | Vim script | [Google Vimscript Style Guide](references/google/vimscriptguide.md) | 1-29 | 273 |
 | XML Document Format | [Google XML Document Format Style Guide](references/google/xmlguide.md) | 1-23 | 233 |

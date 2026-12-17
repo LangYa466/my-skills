@@ -241,11 +241,11 @@
       "url": "https://google.github.io/styleguide/tsguide.html",
       "repository": "google/styleguide",
       "path": "tsguide.md",
-      "revision": "fdbfa1336302cd92bdb7e621a5b1a711afb52be6",
-      "updated": "2026-12-07",
+      "revision": "c0dac57f2c52b7ddd228d5ffdf4040436f4d8880",
+      "updated": "2026-12-17",
       "license": "CC-BY-3.0",
       "indexEnd": 63,
-      "lines": 3579
+      "lines": 3592
     },
     {
       "file": "references/google/verilogguide.md",
